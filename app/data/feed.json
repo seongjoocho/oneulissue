@@ -1,0 +1,809 @@
+{
+  "meta": {
+    "app": "oneulissue",
+    "schema": 1,
+    "version": "v0.1.0",
+    "generatedAt": "2026-12-28T23:59:13+09:00",
+    "dateKst": "2026-12-28",
+    "counts": {
+      "total": 18,
+      "byCategory": {
+        "ent": 6,
+        "soc": 6,
+        "life": 6
+      }
+    },
+    "sources": [
+      "yna_ent",
+      "yna_soc",
+      "yna_culture",
+      "yna_health",
+      "yna_economy",
+      "hani",
+      "trends",
+      "oneultop"
+    ],
+    "filter": {
+      "ruleVersion": "v2",
+      "patternCount": 390,
+      "collected": 630,
+      "passed": 225,
+      "blocked": 208,
+      "blockedByCategory": {
+        "사건사고·재난": 58,
+        "스포츠(범위 밖)": 3,
+        "경제·공포": 26,
+        "정치": 108,
+        "지역·비이슈(품질컷)": 4,
+        "국제·전쟁": 9
+      },
+      "v2Passed": 422,
+      "qualityDropped": 197,
+      "qualityDroppedBy": {
+        "bracket-pr": 53,
+        "tech-biz": 24,
+        "sports": 6,
+        "local-pr": 62,
+        "accident": 11,
+        "finance": 23,
+        "politics-extra": 2,
+        "pharma-biz": 7,
+        "economy-not-life": 7,
+        "opinion": 1,
+        "military": 1
+      },
+      "trends": {
+        "collected": 10,
+        "passed": 4,
+        "blocked": 4,
+        "qualityBlocked": 2,
+        "passedKeywords": [
+          "소비 200+",
+          "서울 경전철 서부선 200+",
+          "이하늬 1000+",
+          "경산시 100+"
+        ],
+        "blockedItems": [
+          {
+            "keyword": "서울 이랜드 fc",
+            "by": "스포츠(범위 밖):K리그"
+          },
+          {
+            "keyword": "다산정약용함",
+            "by": "국제·전쟁:미사일"
+          },
+          {
+            "keyword": "박홍근",
+            "by": "품질컷:politics-extra"
+          },
+          {
+            "keyword": "유담",
+            "by": "정치:탄핵"
+          },
+          {
+            "keyword": "삼성 갤럭시 z 폴드 6",
+            "by": "경제·공포:삼성전자"
+          },
+          {
+            "keyword": "상표",
+            "by": "품질컷:tech-biz"
+          }
+        ]
+      },
+      "oneultop": {
+        "collected": 1360,
+        "passed": 1124,
+        "blocked": 236,
+        "updatedAtKst": "2026-12-28 23:46 KST"
+      }
+    },
+    "sourceStatus": [
+      {
+        "id": "yna_ent",
+        "label": "연합뉴스 연예",
+        "status": "ok",
+        "http": 200,
+        "bytes": 101933,
+        "items": 120
+      },
+      {
+        "id": "yna_soc",
+        "label": "연합뉴스 사회",
+        "status": "ok",
+        "http": 200,
+        "bytes": 93505,
+        "items": 120
+      },
+      {
+        "id": "yna_culture",
+        "label": "연합뉴스 문화",
+        "status": "ok",
+        "http": 200,
+        "bytes": 94729,
+        "items": 120
+      },
+      {
+        "id": "yna_health",
+        "label": "연합뉴스 건강",
+        "status": "ok",
+        "http": 200,
+        "bytes": 97039,
+        "items": 120
+      },
+      {
+        "id": "yna_economy",
+        "label": "연합뉴스 생활경제",
+        "status": "ok",
+        "http": 200,
+        "bytes": 91944,
+        "items": 120
+      },
+      {
+        "id": "hani",
+        "label": "한겨레",
+        "status": "ok",
+        "http": 200,
+        "bytes": 29744,
+        "items": 30
+      },
+      {
+        "id": "trends",
+        "label": "Google Trends KR",
+        "status": "ok",
+        "http": 200,
+        "bytes": 20404,
+        "items": 10
+      },
+      {
+        "id": "oneultop",
+        "label": "오늘의탑 교차",
+        "status": "ok",
+        "http": 200,
+        "bytes": 1291447,
+        "items": 1360,
+        "updatedAtKst": "2026-12-28 23:46 KST"
+      }
+    ],
+    "widgetUrl": "./widget.json",
+    "googleNewsEnabled": false,
+    "aiSummary": "deterministic-fallback"
+  },
+  "items": [
+    {
+      "id": "2026-12-28-ent-01",
+      "rank": 1,
+      "category": "ent",
+      "categoryLabel": "연예",
+      "title": "롤링, 드라마판 '해리포터' 호평…\"새 스네이프 좋아하게 될 것\"",
+      "why": "커뮤니티 4곳에서 ‘롤링’ 관련 글이 함께 올라오고 있어요.",
+      "tags": [
+        "롤링",
+        "드라마판",
+        "해리포터"
+      ],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226032700075"
+        }
+      ],
+      "heat": 44,
+      "publishedAt": "2026-12-26 13:09 KST",
+      "publishedAtIso": "2026-12-26T04:09:15.000Z",
+      "signals": {
+        "trend": null,
+        "related": 1,
+        "communitySites": 4,
+        "communityPosts": 5,
+        "feeds": [
+          "연합뉴스 연예"
+        ],
+        "sources": [
+          "연합뉴스"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-ent-02",
+      "rank": 2,
+      "category": "ent",
+      "categoryLabel": "연예",
+      "title": "이하늬, '천천히 강렬하게' 출연 소감 \"출산 후 꿈에 대한 고민, 양자의 대사에 위로받아\"",
+      "why": "구글 트렌드 KR에 ‘이하늬’가 1000+로 오르며 관심이 쏠렸어요.\n관련 기사 3건도 함께 확인돼요.",
+      "tags": [
+        "이하늬",
+        "천천히",
+        "강렬하게"
+      ],
+      "links": [
+        {
+          "name": "iMBC 연예",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529586"
+        },
+        {
+          "name": "매일경제",
+          "url": "https://www.mk.co.kr/news/hot-issues/12244001"
+        },
+        {
+          "name": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010011073"
+        }
+      ],
+      "heat": 42,
+      "publishedAt": "2026-12-28 22:10 KST",
+      "publishedAtIso": "2026-12-28T13:10:00.000Z",
+      "signals": {
+        "trend": {
+          "keyword": "이하늬",
+          "traffic": "1000+"
+        },
+        "related": 3,
+        "communitySites": 0,
+        "communityPosts": 0,
+        "feeds": [],
+        "sources": [
+          "iMBC 연예",
+          "매일경제",
+          "아시아투데이"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-soc-01",
+      "rank": 3,
+      "category": "soc",
+      "categoryLabel": "사회",
+      "title": "제주 첫 상급종합병원 지정에 제주도 \"원정진료 부담 줄이겠다\"",
+      "why": "커뮤니티 2곳에서 ‘제주’ 관련 글이 함께 올라오고 있어요.\n관련 기사 4건도 함께 확인돼요.",
+      "tags": [
+        "제주",
+        "상급종합병원",
+        "원정진료"
+      ],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224036751056"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224036700056"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223177351530"
+        }
+      ],
+      "heat": 41,
+      "publishedAt": "2026-12-24 10:44 KST",
+      "publishedAtIso": "2026-12-24T01:44:35.000Z",
+      "signals": {
+        "trend": null,
+        "related": 4,
+        "communitySites": 2,
+        "communityPosts": 2,
+        "feeds": [
+          "연합뉴스 건강"
+        ],
+        "sources": [
+          "연합뉴스"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-ent-03",
+      "rank": 4,
+      "category": "ent",
+      "categoryLabel": "연예",
+      "title": "웹소설 원작 '세이렌' 뮤지컬로…박은태·김준수·전동석 캐스팅",
+      "why": "커뮤니티 3곳에서 ‘웹소설’ 관련 글이 함께 올라오고 있어요.",
+      "tags": [
+        "웹소설",
+        "원작",
+        "세이렌"
+      ],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228045800005"
+        }
+      ],
+      "heat": 36.5,
+      "publishedAt": "2026-12-28 10:26 KST",
+      "publishedAtIso": "2026-12-28T01:26:34.000Z",
+      "signals": {
+        "trend": null,
+        "related": 1,
+        "communitySites": 3,
+        "communityPosts": 3,
+        "feeds": [
+          "연합뉴스 문화"
+        ],
+        "sources": [
+          "연합뉴스"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-life-01",
+      "rank": 5,
+      "category": "life",
+      "categoryLabel": "일상",
+      "title": "약물 중독위험 청소년, 우울감 호소 많아…42% 식욕억제제 경험",
+      "why": "커뮤니티 3곳에서 ‘약물’ 관련 글이 함께 올라오고 있어요.",
+      "tags": [
+        "약물",
+        "중독위험",
+        "청소년"
+      ],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226042400530"
+        }
+      ],
+      "heat": 36.5,
+      "publishedAt": "2026-12-27 06:09 KST",
+      "publishedAtIso": "2026-12-26T21:09:00.000Z",
+      "signals": {
+        "trend": null,
+        "related": 1,
+        "communitySites": 3,
+        "communityPosts": 4,
+        "feeds": [
+          "연합뉴스 건강"
+        ],
+        "sources": [
+          "연합뉴스"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-ent-04",
+      "rank": 6,
+      "category": "ent",
+      "categoryLabel": "연예",
+      "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
+      "why": "커뮤니티 3곳에서 ‘말자쇼’ 관련 글이 함께 올라오고 있어요.",
+      "tags": [
+        "말자쇼",
+        "김영희",
+        "kbs"
+      ],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227002000005"
+        }
+      ],
+      "heat": 36.5,
+      "publishedAt": "2026-12-27 02:36 KST",
+      "publishedAtIso": "2026-12-26T17:36:13.000Z",
+      "signals": {
+        "trend": null,
+        "related": 1,
+        "communitySites": 3,
+        "communityPosts": 4,
+        "feeds": [
+          "연합뉴스 연예"
+        ],
+        "sources": [
+          "연합뉴스"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-ent-05",
+      "rank": 7,
+      "category": "ent",
+      "categoryLabel": "연예",
+      "title": "'어벤져스: 둠스데이' 400만명 돌파…'듄: 파트 3'은 100만 넘어",
+      "why": "커뮤니티 3곳에서 ‘어벤져스’ 관련 글이 함께 올라오고 있어요.",
+      "tags": [
+        "어벤져스",
+        "둠스데이",
+        "넘어"
+      ],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226017800005"
+        }
+      ],
+      "heat": 36.5,
+      "publishedAt": "2026-12-26 09:42 KST",
+      "publishedAtIso": "2026-12-26T00:42:57.000Z",
+      "signals": {
+        "trend": null,
+        "related": 1,
+        "communitySites": 3,
+        "communityPosts": 3,
+        "feeds": [
+          "연합뉴스 연예"
+        ],
+        "sources": [
+          "연합뉴스"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-life-02",
+      "rank": 8,
+      "category": "life",
+      "categoryLabel": "일상",
+      "title": "나주 관광객 500만명 돌파…숙박·음식 소비도 두 자릿수 증가",
+      "why": "구글 트렌드 KR에 ‘소비’가 200+로 오르며 관심이 쏠렸어요.",
+      "tags": [
+        "소비",
+        "나주",
+        "관광객"
+      ],
+      "links": [
+        {
+          "name": "브릿지경제",
+          "url": "https://www.viva100.com/article/20261228500743"
+        }
+      ],
+      "heat": 34,
+      "publishedAt": "2026-12-28 22:30 KST",
+      "publishedAtIso": "2026-12-28T13:30:00.000Z",
+      "signals": {
+        "trend": {
+          "keyword": "소비",
+          "traffic": "200+"
+        },
+        "related": 1,
+        "communitySites": 0,
+        "communityPosts": 0,
+        "feeds": [],
+        "sources": [
+          "브릿지경제"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-life-03",
+      "rank": 9,
+      "category": "life",
+      "categoryLabel": "일상",
+      "title": "식약처, '카드뮴 초과' 중국산 고사리 일부 제품 회수",
+      "why": "커뮤니티 2곳에서 ‘식약처’ 관련 글이 함께 올라오고 있어요.",
+      "tags": [
+        "식약처",
+        "카드뮴",
+        "초과"
+      ],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228153100017"
+        }
+      ],
+      "heat": 29,
+      "publishedAt": "2026-12-28 18:50 KST",
+      "publishedAtIso": "2026-12-28T09:50:23.000Z",
+      "signals": {
+        "trend": null,
+        "related": 1,
+        "communitySites": 2,
+        "communityPosts": 2,
+        "feeds": [
+          "연합뉴스 건강"
+        ],
+        "sources": [
+          "연합뉴스"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-life-04",
+      "rank": 10,
+      "category": "life",
+      "categoryLabel": "일상",
+      "title": "롯데호텔앤리조트, 자체 침구 브랜드 '해온' 차렵이불 출시",
+      "why": "커뮤니티 2곳에서 ‘롯데호텔앤리조트’ 관련 글이 함께 올라오고 있어요.",
+      "tags": [
+        "롯데호텔앤리조트",
+        "침구",
+        "브랜드"
+      ],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228045700030"
+        }
+      ],
+      "heat": 29,
+      "publishedAt": "2026-12-28 10:10 KST",
+      "publishedAtIso": "2026-12-28T01:10:31.000Z",
+      "signals": {
+        "trend": null,
+        "related": 1,
+        "communitySites": 2,
+        "communityPosts": 2,
+        "feeds": [
+          "연합뉴스 문화"
+        ],
+        "sources": [
+          "연합뉴스"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-ent-06",
+      "rank": 11,
+      "category": "ent",
+      "categoryLabel": "연예",
+      "title": "[2027 가요계] SM·YG·JYP 신인 출격…뉴진스 3년 만에 컴백",
+      "why": "커뮤니티 2곳에서 ‘sm’ 관련 글이 함께 올라오고 있어요.",
+      "tags": [
+        "sm",
+        "yg",
+        "jyp"
+      ],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222082000005"
+        }
+      ],
+      "heat": 29,
+      "publishedAt": "2026-12-28 07:00 KST",
+      "publishedAtIso": "2026-12-27T22:00:13.000Z",
+      "signals": {
+        "trend": null,
+        "related": 1,
+        "communitySites": 2,
+        "communityPosts": 2,
+        "feeds": [
+          "연합뉴스 연예"
+        ],
+        "sources": [
+          "연합뉴스"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-life-05",
+      "rank": 12,
+      "category": "life",
+      "categoryLabel": "일상",
+      "title": "전북대 약대 유치 이끈 황기준 명예교수, 또 1억 기부",
+      "why": "커뮤니티 2곳에서 ‘전북대’ 관련 글이 함께 올라오고 있어요.",
+      "tags": [
+        "전북대",
+        "약대",
+        "유치"
+      ],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224101800055"
+        }
+      ],
+      "heat": 29,
+      "publishedAt": "2026-12-24 14:22 KST",
+      "publishedAtIso": "2026-12-24T05:22:18.000Z",
+      "signals": {
+        "trend": null,
+        "related": 1,
+        "communitySites": 2,
+        "communityPosts": 3,
+        "feeds": [
+          "연합뉴스 건강"
+        ],
+        "sources": [
+          "연합뉴스"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-soc-02",
+      "rank": 13,
+      "category": "soc",
+      "categoryLabel": "사회",
+      "title": "화순전남대병원 상급종합병원 최종 탈락, 암 특화 재편 예상",
+      "why": "‘화순전남대병원’ 관련 기사가 2건 이어지며 여러 매체가 함께 다뤘어요.",
+      "tags": [
+        "화순전남대병원",
+        "상급종합병원",
+        "탈락"
+      ],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224035800054"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224035851054"
+        }
+      ],
+      "heat": 18,
+      "publishedAt": "2026-12-24 09:53 KST",
+      "publishedAtIso": "2026-12-24T00:53:35.000Z",
+      "signals": {
+        "trend": null,
+        "related": 2,
+        "communitySites": 0,
+        "communityPosts": 0,
+        "feeds": [
+          "연합뉴스 건강"
+        ],
+        "sources": [
+          "연합뉴스"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-soc-03",
+      "rank": 14,
+      "category": "soc",
+      "categoryLabel": "사회",
+      "title": "관광객·유학생 ‘응급입원’ 도움 청해도…병원 찾아 뺑뺑이",
+      "why": "한겨레에서 ‘관광객’ 관련 소식이 올라오며 오늘의 사회 이슈로 눈에 띄었어요.",
+      "tags": [
+        "관광객",
+        "유학생",
+        "응급입원"
+      ],
+      "links": [
+        {
+          "name": "한겨레",
+          "url": "https://www.hani.co.kr/arti/society/society_general/1294045.html"
+        }
+      ],
+      "heat": 14,
+      "publishedAt": "2026-12-28 23:59 KST",
+      "publishedAtIso": "2026-12-28T14:59:13.126Z",
+      "signals": {
+        "trend": null,
+        "related": 1,
+        "communitySites": 0,
+        "communityPosts": 0,
+        "feeds": [
+          "한겨레"
+        ],
+        "sources": [
+          "한겨레"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-life-06",
+      "rank": 15,
+      "category": "life",
+      "categoryLabel": "일상",
+      "title": "올겨울도 독수리에게 한 끼를…임진강가의 ‘독수리식당’",
+      "why": "한겨레에서 ‘올겨울’ 관련 소식이 올라오며 오늘의 일상 이슈로 눈에 띄었어요.",
+      "tags": [
+        "올겨울",
+        "독수리",
+        "임진강가"
+      ],
+      "links": [
+        {
+          "name": "한겨레",
+          "url": "https://www.hani.co.kr/arti/area/capital/1294039.html"
+        }
+      ],
+      "heat": 14,
+      "publishedAt": "2026-12-28 23:59 KST",
+      "publishedAtIso": "2026-12-28T14:59:13.126Z",
+      "signals": {
+        "trend": null,
+        "related": 1,
+        "communitySites": 0,
+        "communityPosts": 0,
+        "feeds": [
+          "한겨레"
+        ],
+        "sources": [
+          "한겨레"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-soc-04",
+      "rank": 16,
+      "category": "soc",
+      "categoryLabel": "사회",
+      "title": "[날씨] 화요일 곳곳 빙판길 주의…충남·전북 서부 비 또는 눈",
+      "why": "연합뉴스에서 ‘빙판길’ 관련 소식이 올라오며 오늘의 사회 이슈로 눈에 띄었어요.",
+      "tags": [
+        "빙판길",
+        "충남",
+        "전북"
+      ],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228140000004"
+        }
+      ],
+      "heat": 14,
+      "publishedAt": "2026-12-28 20:00 KST",
+      "publishedAtIso": "2026-12-28T11:00:00.000Z",
+      "signals": {
+        "trend": null,
+        "related": 1,
+        "communitySites": 0,
+        "communityPosts": 0,
+        "feeds": [
+          "연합뉴스 사회"
+        ],
+        "sources": [
+          "연합뉴스"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-soc-05",
+      "rank": 17,
+      "category": "soc",
+      "categoryLabel": "사회",
+      "title": "서울 서부선 민간사업자 모집 재공고에도 유찰…\"재정사업 전환\"",
+      "why": "연합뉴스에서 ‘서부선’ 관련 소식이 올라오며 오늘의 사회 이슈로 눈에 띄었어요.",
+      "tags": [
+        "서부선",
+        "민간사업자",
+        "모집"
+      ],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228155800004"
+        }
+      ],
+      "heat": 14,
+      "publishedAt": "2026-12-28 18:36 KST",
+      "publishedAtIso": "2026-12-28T09:36:15.000Z",
+      "signals": {
+        "trend": null,
+        "related": 1,
+        "communitySites": 0,
+        "communityPosts": 0,
+        "feeds": [
+          "연합뉴스 사회"
+        ],
+        "sources": [
+          "연합뉴스"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-soc-06",
+      "rank": 18,
+      "category": "soc",
+      "categoryLabel": "사회",
+      "title": "화요일 다소 추워져…중부·경북내륙 아침 -5도 안팎",
+      "why": "연합뉴스에서 ‘중부’ 관련 소식이 올라오며 오늘의 사회 이슈로 눈에 띄었어요.",
+      "tags": [
+        "중부",
+        "경북내륙",
+        "화요일"
+      ],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228139500530"
+        }
+      ],
+      "heat": 14,
+      "publishedAt": "2026-12-28 17:16 KST",
+      "publishedAtIso": "2026-12-28T08:16:08.000Z",
+      "signals": {
+        "trend": null,
+        "related": 1,
+        "communitySites": 0,
+        "communityPosts": 0,
+        "feeds": [
+          "연합뉴스 사회"
+        ],
+        "sources": [
+          "연합뉴스"
+        ]
+      }
+    }
+  ]
+}

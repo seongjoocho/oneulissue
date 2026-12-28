@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F5F5F7">
+  <meta name="description" content="오늘의이슈 — 지금 뜨는 연예·사회·일상 이슈 요약. 사진 없이 제목과 3초 요약, 원문 링크로 빠르게 확인하세요.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="오늘의이슈">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>오늘의이슈 — 지금 뜨는 연예·사회·일상 이슈 요약</title>
+  <!-- OpenGraph · Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="오늘의이슈">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="오늘의이슈 — 지금 뜨는 연예·사회·일상 이슈 요약">
+  <meta property="og:description" content="지금 뜨는 연예·사회·일상 이슈를 한눈에. ‘왜 떴지?’ 3초 요약과 원문 링크만 담았어요.">
+  <meta property="og:image" content="./icons/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="오늘의이슈 — 지금 뜨는 연예·사회·일상 이슈 요약">
+  <meta name="twitter:description" content="지금 뜨는 연예·사회·일상 이슈를 한눈에. ‘왜 떴지?’ 3초 요약과 원문 링크만 담았어요.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="./icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="preload" href="./fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./css/styles.css?v=010">
+  <script>
+    // 첫 페인트 전에 테마 적용 (깜빡임 방지) · 저장값 없으면 시스템 자동
+    (function () {
+      try {
+        var saved = localStorage.getItem('oneulissue.theme.v1');
+        var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved === 'light' || saved === 'dark' ? saved : (dark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="app" id="app">
+    <div class="top" id="top">
+      <header class="header" id="header">
+        <div class="header-row">
+          <div class="brand">
+            <img class="brand-mark" src="./icons/icon-192.png" alt="" width="32" height="32">
+            <div class="brand-text">
+              <h1 class="brand-name">오늘의이슈</h1>
+            </div>
+          </div>
+          <div class="header-actions">
+            <button class="icon-btn" id="openSavedBtn" type="button" aria-label="저장한 이슈 보기" title="저장한 이슈">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.2L5 21V4a1 1 0 0 1 1-1z"/></svg>
+              <span class="badge" id="savedBadge" hidden>0</span>
+            </button>
+            <button class="icon-btn" id="searchToggleBtn" type="button" aria-label="키워드 검색" title="키워드 검색" aria-expanded="false" aria-controls="searchPanel">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+            </button>
+            <button class="icon-btn" id="themeToggleBtn" type="button" aria-label="라이트·다크 모드 전환" title="라이트·다크 모드">
+              <svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8z"/></svg>
+              <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.5 12H2.3M21.7 12h-2.2M5.7 5.7l1.6 1.6M16.7 16.7l1.6 1.6M18.3 5.7l-1.6 1.6M7.3 16.7l-1.6 1.6"/></svg>
+            </button>
+            <button class="icon-btn" id="refreshBtn" type="button" aria-label="새로고침" title="새로고침">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="header-subrow">
+          <p class="brand-sub">지금 뜨는 연예·사회·일상 이슈 요약</p>
+          <div class="header-meta">
+            <span class="live-dot" id="liveDot" aria-hidden="true"></span>
+            <span id="statLine">불러오는 중…</span>
+          </div>
+        </div>
+
+        <!-- 키워드 빠른 검색 (돋보기 토글) -->
+        <div class="search-wrap" id="searchPanel" aria-hidden="true">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+            <input id="searchInput" type="search" inputmode="search" enterkeyhint="search" placeholder="제목·태그·요약에서 키워드 검색" autocomplete="off" aria-label="이슈 검색">
+            <button class="search-clear" id="searchClearBtn" type="button" aria-label="검색어 지우기" hidden>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- 4탭: 지금 화제 · 연예 · 사회 · 일상 -->
+      <nav class="tabs" id="tabs" role="tablist" aria-label="이슈 카테고리">
+        <span class="tabs-indicator" id="tabsIndicator" aria-hidden="true"></span>
+        <button class="tab is-active" type="button" role="tab" data-tab="hot" aria-selected="true" id="tab-hot">지금 화제</button>
+        <button class="tab" type="button" role="tab" data-tab="ent" aria-selected="false" id="tab-ent">연예</button>
+        <button class="tab" type="button" role="tab" data-tab="soc" aria-selected="false" id="tab-soc">사회</button>
+        <button class="tab" type="button" role="tab" data-tab="life" aria-selected="false" id="tab-life">일상</button>
+      </nav>
+      <div class="search-status" id="searchStatus" hidden></div>
+    </div>
+
+    <main class="main" id="main">
+      <section class="feed" id="feed" aria-live="polite" aria-busy="true"></section>
+      <footer class="site-foot">
+        <p class="foot-note">원문은 각 언론사에 있습니다 · 사진은 쓰지 않고 제목·자체 요약·링크만 담아요.</p>
+        <p class="foot-links"><a href="./privacy.html">개인정보처리방침</a><span aria-hidden="true">·</span><span>회원가입 없음 · 무료</span></p>
+      </footer>
+    </main>
+
+    <!-- ↑ 맨 위로 미니 pill -->
+    <button class="back-top" id="backTopBtn" type="button" aria-label="맨 위로" title="맨 위로" tabindex="-1" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M6 11l6-6 6 6"/></svg>
+    </button>
+
+    <!-- 하단 패밀리 독 -->
+    <nav class="dock" id="dock" aria-label="오늘의 시리즈">
+      <a class="dock-item" href="https://oneultop.vercel.app/?utm_source=oneulissue&amp;utm_medium=dock" target="_blank" rel="noopener" data-family="oneultop">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9l8-5 8 5v10"/><path d="M9 19v-6h6v6"/></svg>
+        <span>오늘의탑</span>
+      </a>
+      <a class="dock-item" href="https://oneulshopping-app.vercel.app/?utm_source=oneulissue&amp;utm_medium=dock" target="_blank" rel="noopener" data-family="oneulshopping">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span>오늘의쇼핑</span>
+      </a>
+      <a class="dock-item" href="https://oneulai-app.vercel.app/?utm_source=oneulissue&amp;utm_medium=dock" target="_blank" rel="noopener" data-family="oneulai">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/></svg>
+        <span>오늘의AI</span>
+      </a>
+      <span class="dock-item is-current" aria-current="page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M8 9h8M8 12.5h8M8 16h5"/></svg>
+        <span>오늘의이슈</span>
+      </span>
+    </nav>
+
+    <!-- 저장한 이슈 시트 -->
+    <div class="sheet-backdrop" id="savedBackdrop" hidden></div>
+    <section class="sheet" id="savedSheet" role="dialog" aria-modal="true" aria-labelledby="savedSheetTitle" hidden tabindex="-1">
+      <div class="sheet-grab" aria-hidden="true"></div>
+      <div class="sheet-head">
+        <h2 class="sheet-title" id="savedSheetTitle">저장한 이슈</h2>
+        <button class="sheet-close" id="savedCloseBtn" type="button" aria-label="닫기">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="saved-list" id="savedList"></div>
+    </section>
+
+    <!-- 토스트 -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script type="module" src="./js/app.js?v=010"></script>
+</body>
+</html>
